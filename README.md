@@ -4,11 +4,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bhavishya%20Kumar&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20CS%20Student%20%7C%20Problem%20Solver&descAlignY=55&descSize=18" />
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Building+AI+Powered+Solutions+%F0%9F%A4%96;Computer+Science+Engineering+%40+DBS+Global+University+%F0%9F%8E%93;Turning+Ideas+Into+Intelligent+Systems+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&height=50&lines=Building+AI+Powered+Solutions+%F0%9F%A4%96;CS+Engineering+%40+DBS+Global+University+%F0%9F%8E%93;Turning+Ideas+Into+Intelligent+Systems+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
-<!-- Profile Views & Followers Badges -->
 ![Profile Views](https://komarev.com/ghpvc/?username=bhavishyakumar&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavishaya-kumar-8a5533373/)
@@ -30,6 +29,7 @@ class BhavishyaKumar:
         self.location    = "India 🇮🇳"
         self.email       = "Kumarbhavishya384@gmail.com"
         self.focus       = ["Artificial Intelligence", "Machine Learning", "AI Agents"]
+        self.projects    = 4  # All AI-powered 🤖
         self.currently   = "Building AI-powered solutions that solve real-world problems"
         self.fun_fact    = "I turn coffee ☕ into intelligent systems 🤖"
 
@@ -60,6 +60,7 @@ me.say_hi()
 ### 🤖 AI / ML
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-06B6D4?style=for-the-badge&logo=opencv&logoColor=white)
 
 </div>
 
@@ -67,70 +68,115 @@ me.say_hi()
 
 ## 🚀 Featured AI Projects
 
+> 💡 **4 AI-powered projects** built to solve real-world problems across Agriculture, Healthcare, Finance & Environment.
+
+---
+
+### 🌾 1. Crop Recommendation System
+
 <div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌾 Crop Recommendation System
-> An AI model that recommends the best crops to grow based on soil & environmental parameters.
-
-**Key Features:**
-- 🧬 Multi-parameter analysis (NPK, temperature, humidity)
-- 🎯 High accuracy ML classification model
-- 🌍 Helps farmers make data-driven decisions
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![ML](https://img.shields.io/badge/-Machine%20Learning-FF6F00?style=flat)
-
-</td>
-<td width="50%" valign="top">
-
-### 👁️ VisionGuard AI
-> An AI-powered visual safety and surveillance system.
-
-**Key Features:**
-- 🔍 Real-time object & threat detection
-- 🧠 Powered by computer vision models
-- 🛡️ Smart alerting mechanism
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![CV](https://img.shields.io/badge/-Computer%20Vision-8B5CF6?style=flat)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 VirtuAudit — Stock Market Agent
-> An intelligent AI agent for automated stock market analysis and auditing.
-
-**Key Features:**
-- 📊 Real-time market data processing
-- 🤖 AI-driven decision insights
-- 📉 Risk & trend analysis
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![AI Agent](https://img.shields.io/badge/-AI%20Agent-10B981?style=flat)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌿 EcoTrack AI — Carbon Footprint Tracker
-> An AI tool that tracks and analyzes individual/organizational carbon emissions.
-
-**Key Features:**
-- 🌱 Personalized carbon footprint report
-- 📡 Smart emission pattern detection
-- ♻️ Eco-friendly recommendations engine
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Sustainability](https://img.shields.io/badge/-Sustainability%20Tech-22C55E?style=flat)
-
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge"/> &nbsp;
+<img src="https://img.shields.io/badge/Domain-AgriTech%20%2F%20AI-16A34A?style=for-the-badge&logo=leaf&logoColor=white"/> &nbsp;
+<img src="https://img.shields.io/badge/Built%20With-Python%20%7C%20ML-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </div>
+
+<br/>
+
+> 🧬 An intelligent AI-powered system that recommends the most suitable crops based on soil composition and environmental conditions — helping farmers make smarter, data-driven decisions.
+
+| Feature | Description |
+|---|---|
+| 🌡️ Environmental Analysis | Considers temperature, humidity & rainfall |
+| 🧪 Soil Parameter Inputs | NPK (Nitrogen, Phosphorus, Potassium) values |
+| 🎯 High Accuracy Model | ML classification with optimized accuracy |
+| 🌍 Real-World Impact | Empowers farmers with intelligent recommendations |
+
+```
+Input  → Soil NPK Values + Climate Data
+Model  → Random Forest / Decision Tree Classifier
+Output → Best Crop Recommendation 🌾
+```
+
+---
+
+### 👁️ 2. VisionGuard AI — Eye Disease Detector
+
+<div align="center">
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge"/> &nbsp;
+<img src="https://img.shields.io/badge/Domain-HealthTech%20%2F%20AI-EF4444?style=for-the-badge&logo=health&logoColor=white"/> &nbsp;
+<img src="https://img.shields.io/badge/Built%20With-Python%20%7C%20Computer%20Vision-06B6D4?style=for-the-badge&logo=opencv&logoColor=white"/>
+</div>
+
+<br/>
+
+> 🏥 An AI-powered computer vision model that detects eye diseases from retinal/eye images — providing early diagnosis support and making quality healthcare more accessible to all.
+
+| Feature | Description |
+|---|---|
+| 🔍 Disease Detection | Identifies cataracts, glaucoma & diabetic retinopathy |
+| 🖼️ Image Analysis | Deep learning on retinal scan images |
+| ⚡ Fast Inference | Real-time prediction with high confidence scores |
+| 🩺 Healthcare Impact | Early detection to prevent vision loss |
+
+```
+Input  → Eye / Retinal Scan Image
+Model  → CNN / Deep Learning Classifier
+Output → Disease Detected + Confidence Score 👁️
+```
+
+---
+
+### 📈 3. VirtuAudit — AI Stock Market Agent
+
+<div align="center">
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge"/> &nbsp;
+<img src="https://img.shields.io/badge/Domain-FinTech%20%2F%20AI%20Agent-F59E0B?style=for-the-badge&logo=yahoo-finance&logoColor=white"/> &nbsp;
+<img src="https://img.shields.io/badge/Built%20With-Python%20%7C%20AI%20Agent-8B5CF6?style=for-the-badge&logo=python&logoColor=white"/>
+</div>
+
+<br/>
+
+> 📊 An intelligent AI agent that autonomously analyzes stock market data, performs financial audits, and generates actionable insights — making financial intelligence available to everyone.
+
+| Feature | Description |
+|---|---|
+| 🤖 Agentic Workflow | Autonomous decision-making AI agent |
+| 📡 Market Data Processing | Real-time stock data analysis |
+| 📉 Risk & Trend Analysis | Pattern recognition for smarter trading insights |
+| 💼 Financial Audit | Automated audit reports and summaries |
+
+```
+Input  → Stock Ticker / Market Data
+Agent  → AI-powered Analysis & Decision Engine
+Output → Financial Insights + Audit Report 📈
+```
+
+---
+
+### 🌿 4. EcoTrack AI — Carbon Footprint Tracker
+
+<div align="center">
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge"/> &nbsp;
+<img src="https://img.shields.io/badge/Domain-CleanTech%20%2F%20AI-10B981?style=for-the-badge&logo=leaflet&logoColor=white"/> &nbsp;
+<img src="https://img.shields.io/badge/Built%20With-Python%20%7C%20ML-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</div>
+
+<br/>
+
+> 🌍 An AI-powered sustainability tool that tracks, analyzes, and helps reduce individual or organizational carbon footprints — contributing to a greener and cleaner planet.
+
+| Feature | Description |
+|---|---|
+| 🌱 Footprint Analysis | Personalized carbon emission calculation |
+| 📡 Smart Detection | AI-driven emission pattern recognition |
+| ♻️ Eco Recommendations | Actionable tips to reduce carbon output |
+| 📊 Detailed Reports | Visual carbon footprint reports & trends |
+
+```
+Input  → Daily Activities / Energy Usage Data
+Model  → AI Emission Calculator + Pattern Detector
+Output → Carbon Footprint Report + Green Tips 🌿
+```
 
 ---
 
@@ -172,7 +218,7 @@ me.say_hi()
 &nbsp;
 [![Gmail](https://img.shields.io/badge/Gmail-Kumarbhavishya384%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kumarbhavishya384@gmail.com)
 &nbsp;
-[![Phone](https://img.shields.io/badge/Phone-+91%209068188593-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919068188593)
+[![Phone](https://img.shields.io/badge/WhatsApp-+91%209068188593-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919068188593)
 
 </div>
 
@@ -180,7 +226,6 @@ me.say_hi()
 
 <div align="center">
 
-<!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
 
 **⭐ If you like my work, consider starring my repositories!**
